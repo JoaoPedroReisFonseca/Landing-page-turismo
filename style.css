@@ -28,3 +28,132 @@ body {
   font-size: 36px;
   margin-top: 0px;
 }
+
+#title p{
+  font-size: 16px;
+  text-align: center;
+  font-style: italic;
+  margin-top: 24px;
+}
+
+#destinos h2{
+  color: #E1624F;
+  font-size: 16px;
+  margin-top: 104px;
+  margin-bottom: 2px;
+}
+
+#destinos h1{
+  margin-top: 0px;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+#destinos p{
+  margin-top: 0px;
+  font-size: 16px;
+  text-align: justify;
+  margin-bottom: 64px;
+}
+
+#haedong h1{
+  font-size: 28px;
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+#haedong p{
+  font-size: 16px;
+  margin-top: 0px;
+  text-align: justify;
+  margin-bottom: 16px;
+}
+
+#haedong h2{
+  font-size: 16px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+#haedong ul{
+  margin-top: 0px;
+  font-size: 16px;
+  color: #0C51A7;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#beomeo h1{
+  font-size: 28px;
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+#beomeo p{
+  font-size: 16px;
+  margin-top: 0px;
+  text-align: justify;
+  margin-bottom: 16px;
+}
+
+#beomeo h2{
+  font-size: 16px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+#beomeo ul{
+  margin-top: 0px;
+  font-size: 16px;
+  color: #0C51A7;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#yongdusan h1{
+  font-size: 28px;
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+#yongdusan p{
+  font-size: 16px;
+  margin-top: 0px;
+  text-align: justify;
+  margin-bottom: 16px;
+}
+
+#yongdusan h2{
+  font-size: 16px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+#yongdusan ul li:nth-child(1) {
+  color: #591B98;
+  font-weight: bold;
+  margin-top: 0px;
+  cursor: pointer;
+}
+
+#yongdusan ul li:nth-child(2) {
+  color: #E5245E;
+  font-weight: bold;
+  margin-top: 0px;
+  cursor: pointer;
+}
+
+#yongdusan ul li:nth-child(3) {
+  color: #E95E10;
+  margin-bottom: 80px;
+  font-weight: bold;
+  margin-top: 0px;
+  cursor: pointer;
+}
+
+p {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 0px;
+  margin-bottom: 130px;
+}
